@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "upstream": "teslashibe/coding-handbook-template",
+  "core_dir": "handbook/core",
+  "org_dir": "handbook/org",
+  "max_page_lines": 180,
+  "stale_days": 90
+}
